@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devops1-config
+data:
+  # Example config values available inside container as env vars
+  APP_ENV: "development"
+  WELCOME_MSG: "Hello from ConfigMap"
